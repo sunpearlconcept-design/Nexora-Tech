@@ -3,46 +3,185 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Softmore Co. - Interior Design</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="Stylesheet" href="Style.css">
+    <title>NEXORA - Tech & Digital Services</title>
 </head>
 <body>
     <!-- Header Section -->
-     <header>
-        <div class="logo"> <span>&odash;</span>Softmore Co.</div>
-        <nav>
-            <li><a href="index.html" class="active">Home</a></li>
-            <li><a href="shop.html">Shop</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="contact.html">Contact</a></li>
+    <header>
+        <div class="logo">NEXORA</div>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#services">Services</a>
+            <a href="#">Solutions</a>
+            <a href="#">About</a>
+            <a href="#">Project</a>
         </nav>
-        
-        <!-- Menu Toggle -->
-        <details class="mobile-menu">
-            <summary>&#9776</summary>
-            <div class="dropdown">
-                <a href="index.html">Home</a>
-                <a href="shop.html">Shop</a>
-                <a href="about.html">About Us</a>
-                <a href="contact.html">Contact</a>
-            </div>
-        </details>
-     </header>
+
+        <div class="nav-cta">Contact</div>
+    </header>
 
     <!-- Hero Section -->
-     <section class="home" id="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="eyebrow">&mdash; CRAFTED FOR MODERN LIVING</div>
-                <h1>Design Your Space,<br>From Vision to Reality</h1>
-                <p>Transform your home thoughtful, natural interiors. We bring your ideas to life through handcrafted designs, timeless materials, sustainable styles</p>
-                <a href="shop.html"><button class="cta-btn">Start Your Design Journey <span>&longrightarrow;</span></button></a>
+    <setion class="home" id="home">
+        <div class="hero-content">
+        <div class="hero-heading"><h1>Build. Innovate. Scale.</h1></div>
+        <p>Empower teams to build products faster, with real-time analytics, seamless integrations, and scalable infastructure for the modern enterprise</p>
+        <div class="cta-btn">
+            <a href="#services"><button>Get Started →</button></a>
+            <button class="cta-span">View work ↘</button>
+        </div>
+        <div class="trust-bar">
+            <p>Trusted by 500+ companies • 99.9% uptime • SOC 2 complaint</p>
+        </div>
+        </div>
+        <div class="hero-image">
+            <img src="IMG-20261009-WA8007.jpg" alt="#" width="80%" style="border-radius: 10px; float: right;">
+        </div>
+    </setion>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-heading">
+            <h2>Our Services</h2>
+        </div>
+
+        <div class="service-container">
+            <div class="card">
+                <div class="card-icon">💻</div>
+                <div class="card-heading"><h3>Web Development</h3></div>
+                <div class="card-details"><p>Clean, modern websites built to perform, convert, and elevate your brand</p></div>
             </div>
-            <div class="hero-image">
-                <img src="Soft-img/file_000000008a3481f49dd1ba338ef2a0cc.png">
+
+            <div class="card">
+                <div class="card-icon">🌍</div>
+                <div class="card-heading"><h3>Software development</h3></div>
+                <div class="card-details"><p>End-to-end software solution tailored to streamline your operations and accurate growth.</p></div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🔗</div>
+                <div class="card-heading"><h3>Blockchain</h3></div>
+                <div class="card-details"><p>Future-ready blockchain products from tokenization to DeFi, built for trust and scalability.</p></div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">☁</div>
+                <div class="card-heading"><h3>Cloud Solutions</h3></div>
+                <div class="card-details"><p>Build and deploy applications with infrasture designed for reliability, performance, and growth.</p></div>
             </div>
         </div>
-     </section>
+    </section>
+
+    <!-- Solution Sections -->
+    <section class="solutions" id="solutions">
+        <div class="section-heading"><h2>Complex Problems. Smarter Solutions</h2></div>
+        
+        <div class="grid-container">
+
+            <div class="solution-card card-1">
+                <div class="solution-icon">📊</div>
+                <div>
+                    <h3>Operational Efficiency</h3>
+                    <p>Automate repetive processes and simplify everyday business operation</p>
+                </div>
+            </div>
+
+            <div class="solution-card card-2">
+                <div class="solution-icon">🔥</div>
+                <div>
+                    <h3>Operational Efficiency</h3>
+                    <p>Automate repetive processes and simplify everyday business operation</p>
+                </div>
+            </div>
+
+            <div class="solution-card card-3">
+                <div class="solution-icon">⚙</div>
+                <div>
+                    <h3>Operational Efficiency</h3>
+                    <p>Automate repetive processes and simplify everyday business operation</p>
+                </div>
+            </div>
+
+            <div class="solution-card card-4">
+                <div class="solution-icon">🛡</div>
+                <div>
+                    <h3>Operational Efficiency</h3>
+                    <p>Automate repetive processes and simplify everyday business operation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--About-Section-->
+   <section class="About">
+    <div class="about-heading"><h2>About us</h2></div>
+    
+    <div id="About">
+        <div class="about-image">
+            <img src="laptop.jpg" alt="">
+        </div>
+        <div class="about-text">
+            <p>NovaTech is a global technology solutions company based in Nigeria, delivering innovative digital experiences across industries. We specialize in building scalable, secure, and efficient software solutions.</p>
+            <p>Our mission is to empower businesses worldwide with cutting-edge technologies and transform ideas into impactful digital realities.</p>
+            <div class="values">
+               <div>Innovation</div>
+               <div>Integrity</div>
+               <div>Reliability</div>
+               <div>Customer Focus</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+  </div>
+
+</section>
+
+
+
+<!-- Portfolio -->
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+  <div class="portfolio">
+
+    <div class="portfolio-card">
+        <img src="Codex.jpg" alt="Project 1">
+        <div class="overlay">
+            <h4>Mecha-Fix</h4>
+            <p>Responsive business website that increased client engagement by 40%.</p>
+        </div>
+    </div>
+
+    <div class="portfolio-card">
+        <img src="NodeTech.jpg.jpeg" alt="Project 2">
+        <div class="overlay">
+            <h4>Project Two</h4>
+            <p>Mobile app for e-commerce that boosted sales and retention.</p>
+        </div>
+    </div>
+
+    <div class="portfolio-card">
+        <img src="Codex.jpg" alt="Project 3">
+        <div class="overlay">
+            <h4>Project Three</h4>
+            <p>UI/UX redesign that improved user satisfaction by 50%.</p>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+ <section class="contact">
+        <div class="contact-heading"><h2>Contact Us</h2></div>
+        <form class="contact-form">
+            <input type="text" placeholder="Full name">
+            <input type="email" placeholder="Email">
+            <input type="tel" pattern="xxx-xxx-xxxx" placeholder="Phone no.">
+            <button type="submit" class="form-btn">Send</button>
+        </form>
+
+ </section>
 </body>
 </html>
